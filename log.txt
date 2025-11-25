@@ -1,0 +1,110 @@
+Triage Queue Log
+
+Inserting: Anna
+Anna	55
+
+Inserting: Greg
+Anna	55
+Greg	40
+
+Inserting: Jasmine
+Jasmine	80
+Anna	55
+Greg	40
+
+Inserting: Kai
+Jasmine	80
+Kai	60
+Anna	55
+Greg	40
+
+Inserting: Bella
+Jasmine	80
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+
+Inserting: Carol
+Carol	100
+Jasmine	80
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+
+Inserting: Dave
+Carol	100
+Jasmine	80
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Inserting: Elain
+Carol	100
+Jasmine	80
+Elain	75
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Treating patients...
+
+Next in queue: Carol
+Treated patient: Carol	100
+Jasmine	80
+Elain	75
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Jasmine
+Treated patient: Jasmine	80
+Elain	75
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Elain
+Treated patient: Elain	75
+Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Bella
+Treated patient: Bella	70
+Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Kai
+Treated patient: Kai	60
+Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Anna
+Treated patient: Anna	55
+Greg	40
+Dave	10
+
+Next in queue: Greg
+Treated patient: Greg	40
+Dave	10
+
+Next in queue: Dave
+Treated patient: Dave	10
+
+
+Total patients treated: 8
